@@ -1,1 +1,3 @@
-Welcome to the Switchboard wiki!
+##Android
+**Permissions**
+```TODO Manifest Code```
