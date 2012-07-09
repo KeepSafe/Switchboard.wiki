@@ -11,3 +11,4 @@
 # TODOs
 * iOS client
 * Documentation for different server installation on platform that officially supports PHP
+* Unit testing
