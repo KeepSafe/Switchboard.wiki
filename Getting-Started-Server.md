@@ -3,7 +3,7 @@
 This is a how to guide to get Switchboard up and running on Heroku. To clarify up front, Heroku does official not support PHP. PHP still runs fine under the Cedar Stack, with not all Plugins supported.
 
 ## Setup a Heroku app
-**Login:**
+### Login:
 
 ```bash
 $ heroku login
@@ -13,9 +13,9 @@ Password (typing will be hidden):
 Authentication successful.
 ```
 
-**Create app:**
+### Create app:
 
-```switchboard``` being out app name in this doc.
+_switchboard_ being out app name in this doc.
 
 ```bash
 $ heroku apps:create switchboard
@@ -23,9 +23,18 @@ Creating switchboard... done, stack is cedar
 http://switchboard.herokuapp.com/ | git@heroku.com:switchboard.git
 ```
 
-git clone git@heroku.com:switchboard.git .
+Get your new Heroku application cloned to your local machine
 
-Use a starter kit to run PHP on Heroku
-https://github.com/winglian/Heroku-PHP
-TODO: Install under Apache web server.
-Heroku is easy.
+```bash 
+git clone git@heroku.com:switchboard.git .
+```
+
+### Install PHP environment
+
+Install _winglians_ getting started on Heroku-PHP kit that you can get under
+
+[https://github.com/winglian/Heroku-PHP](https://github.com/winglian/Heroku-PHP)
+
+and copy the ```switchboard/server/php/src``` folder to ```htdocs```
+
+Now you should be ready to push your new PHP app back to Heroku with ```git push origin master```
