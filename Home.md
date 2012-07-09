@@ -1,7 +1,9 @@
 ##Android
-**Permissions**
+**Permissions required**
 
-```TODO Manifest Code```
+```xml
+<uses-permission android:name="android.permission.INTERNET" />
+```
 
 **Get started**
 
