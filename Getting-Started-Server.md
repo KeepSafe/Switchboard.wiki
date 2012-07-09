@@ -23,7 +23,7 @@ Creating switchboard... done, stack is cedar
 http://switchboard.herokuapp.com/ | git@heroku.com:switchboard.git
 ```
 
-Get your new Heroku application cloned to your local machine
+It is important that the new application is created on the Cedar Stack. Get your new Heroku application cloned to your local machine
 
 ```bash 
 git clone git@heroku.com:switchboard.git .
