@@ -1,7 +1,13 @@
 # Getting started guide
 
-## Mobile Client
+## Usage
+
+### Mobile Client
 
 * [Android](https://github.com/KeepSafe/Switchboard/wiki/Getting-Started-Client)
 
-# Server
+### Server
+
+# TODOs
+* iOS client
+* Documentation for different server installation on platform that officially supports PHP
