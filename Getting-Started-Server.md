@@ -31,7 +31,7 @@ It is important that the new application is created on the Cedar Stack. Get your
 git clone git@heroku.com:switchboard.git .
 ```
 
-Copy switchboard example code:
+### Copy switchboard example code and push:
 
 ```bash
 cp switchboard/server/php/example .
