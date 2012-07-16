@@ -28,13 +28,14 @@ http://switchboard.herokuapp.com/ | git@heroku.com:switchboard.git
 It is important that the new application is created on the Cedar Stack. Get your new Heroku application cloned to your local machine
 
 ```bash 
-git clone git@heroku.com:switchboard.git
+$ git clone git@heroku.com:switchboard.git
+warning: You appear to have cloned an empty repository.
 ```
 
 ### Copy switchboard example code and push:
 
 ```bash
-cp -r switchboard/server/php/example/* .
+$ cp -r switchboard/server/php/example/* .
 ```
 
 folder your new heroku app folder. 
@@ -42,8 +43,8 @@ folder your new heroku app folder.
 Now you should be ready to push your new PHP app back to Heroku with 
 
 ```bash
-git add .
-git commit -m 'added example Switchboard app'
-# origin is your heroku app origin
-git push origin master
+$ git add .
+$ git commit -m 'added example Switchboard app'
+$ # origin is your heroku app origin
+$ git push origin master
 ```
