@@ -17,10 +17,10 @@ Authentication successful.
 
 ### Create app:
 
-_switchboard_ being out app name in this doc.
+_switchboard_ being our app name in this doc.
 
 ```bash
-$ heroku apps:create switchboard
+$ heroku apps:create --stack cedar switchboard
 Creating switchboard... done, stack is cedar
 http://switchboard.herokuapp.com/ | git@heroku.com:switchboard.git
 ```
@@ -34,7 +34,7 @@ git clone git@heroku.com:switchboard.git .
 ### Copy switchboard example code and push:
 
 ```bash
-cp switchboard/server/php/example .
+cp -r switchboard/server/php/example/* .
 ```
 
 folder your new heroku app folder. 
