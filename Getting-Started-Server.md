@@ -28,7 +28,7 @@ http://switchboard.herokuapp.com/ | git@heroku.com:switchboard.git
 It is important that the new application is created on the Cedar Stack. Get your new Heroku application cloned to your local machine
 
 ```bash 
-git clone git@heroku.com:switchboard.git .
+git clone git@heroku.com:switchboard.git
 ```
 
 ### Copy switchboard example code and push:
